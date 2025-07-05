@@ -1,4 +1,4 @@
-## ELRSb - Bind on a switch 
+## Bind on a switch 
 
 ELRSb allows any switch to be used as a bind / unbind button which can be used to transfer ownership of a drone, airplane, car, or helicopter to another ExpressLRS user. This works on colorlcd radios (e.g. TX16s MK II) as well as B&W radios (e.g. Boxer).
 
