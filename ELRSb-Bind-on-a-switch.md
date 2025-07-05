@@ -22,7 +22,7 @@ Krhom has a great video showing how to set this up as well [Lending Your FPV Qua
 
 ### Behavior
 
-If a receiver is connected, triggering the script with your selected switch will put the receiver into bind mode. If there is no receiver connected, the TX will send a bind command to attempt to bind to a waiting receiver. The bind behavior of the receiver is slightly different depending on the "Binding Storage" configuration option of the receiver:
+If a receiver is connected, triggering the script with your selected switch will put the receiver into bind mode. If there is no receiver connected, the TX will send a bind command to attempt to bind to a waiting receiver. The bind behavior of the receiver is slightly different depending on the "Bind Storage" configuration option of the receiver:
 
 * Persistent - Using this script will **transfer** the receiver to the TX that binds with it. That association is permanent unless the receiver is put into bind mode to transfer it again.
 * Volatile - The receiver will only stay bound to this transmitter as long as it is powered. The bind will never be stored.
