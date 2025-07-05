@@ -1,3 +1,5 @@
+## ELRSb - Bind on a switch 
+
 ELRSb allows any switch to be used as a bind / unbind button which can be used to transfer ownership of a drone, airplane, car, or helicopter to another ExpressLRS user. This works on colorlcd radios (e.g. TX16s MK II) as well as B&W radios (e.g. Boxer).
 
 Binding is a one-time process to associate the transmitter module with a receiver. This information is stored on the RX and binding is not needed on every power up. The state of the receiver can be determined by looking at its LED. Slow blink, 1x a second = receiver is bound and looking for a connection. Quick double blink = receiver is in bind mode, waiting for a bind command from the TX.
