@@ -34,6 +34,6 @@ If a receiver is connected, triggering the script with your selected switch will
 
 Dedicated Bind / Unbind special functions may be assigned instead of using the Binding Toggle script (ELRSt)
 
-* ELRSb - Force TX to send Bind command
-* ELRSu - Force RX to enter Bind mode (only if connected obviously)
+* ELRSb - Bind. Force TX to send Bind command
+* ELRSu - Unbind. Force RX to enter Bind mode (only if connected obviously)
 * ELRSt - Toggle. Enter Bind mode if connected, send Bind command if not connected
