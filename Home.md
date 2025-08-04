@@ -1,7 +1,7 @@
 The ElrsTelemWidget is a repository of ExpressLRS lua scripts to extend the EdgeTX experience. Scripts include:
 
 * [[ELRSTelem]] - A widget for colorlcd radios for displaying ExpressLRS LinkStats telemetry
-* [[ELRSb]] - A function script for allowing the use of any switch as a bind button
+* [[ELRSb]] - A set of function scripts for allowing the use of any switch as a bind button
 
 ### Installation
 
